@@ -2,8 +2,7 @@
 .env
 
 # Pastas do sistema
-writable/
-vendor/
+
 
 # Logs
 *.log
