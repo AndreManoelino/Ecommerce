@@ -1,0 +1,12 @@
+# CodeIgniter 4
+.env
+
+# Pastas do sistema
+writable/
+vendor/
+
+# Logs
+*.log
+
+# Cache
+cache/
