@@ -75,7 +75,7 @@
         <div class="menu-item">
             <button class="menu-btn toggle">Estoque</button>
             <div class="submenu">
-                <a href="#">Produtos</a>
+                <a href="<?= base_url('produtos') ?>">Produtos</a>
                 <a href="#">Categorias</a>
                 <a href="#">Movimentações</a>
                 <a href="#">Inventário</a>
@@ -133,6 +133,7 @@
             <div class="submenu">
 
                 <a href="#">Usuários</a>
+                <a href="#">URL Clientes</a>
                 <a href="#">Permissões</a>
                 <a href="#">Logs</a>
                 <a href="#">Auditoria</a>
